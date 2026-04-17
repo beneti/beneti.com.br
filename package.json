@@ -1,0 +1,12 @@
+{
+  "name": "fredbeneti-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev ./public --port 3000",
+    "deploy": "wrangler pages deploy ./public --project-name fredbeneti"
+  },
+  "devDependencies": {
+    "wrangler": "^4.80.0"
+  }
+}
