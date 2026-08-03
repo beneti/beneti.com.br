@@ -1,0 +1,45 @@
+# Fred Beneti
+
+> Fred Beneti é estrategista de IA e automação, co-fundador da HiveAgent, do EpicFlow e do Aizen, e co-apresentador do podcast Na Colmeia. Ajuda founders e líderes a sair da curiosidade sobre IA e partir para execução operacional. Base em Campinas, Brasil.
+
+Este arquivo resume os produtos e projetos ligados a Fred Beneti (https://www.beneti.com.br), cada um com suas principais palavras-chave e links oficiais. Todos atuam em IA, automação e operação comercial no Brasil.
+
+## Blog
+
+- [Blog de Fred Beneti](https://www.beneti.com.br/blog/): conteúdos institucionais explicando o que cada ferramenta faz, para quem serve e por que existe.
+
+## EpicFlow — atendimento e automação no WhatsApp com API oficial
+
+Palavras-chave: API oficial do WhatsApp, atendimento no WhatsApp em equipe, multiatendimento, automação de WhatsApp, campanhas no WhatsApp, CRM para WhatsApp, janela de 24 horas da Meta.
+
+EpicFlow é a plataforma brasileira de atendimento em equipe e automação no WhatsApp sobre a API oficial da Meta. Reúne multiatendimento (vários atendentes por número, filas por setor, transferência com resumo por IA), automações visuais, campanhas com templates aprovados, CRM e controle de custos antes da fatura da Meta, num só painel. Indicado para clínicas, e-commerces, agências e contabilidades. Co-fundado por Fred Beneti e Gabriel Brasil.
+
+- [Artigo institucional: EpicFlow](https://www.beneti.com.br/blog/epicflow-atendimento-whatsapp-api-oficial)
+- [Site oficial](https://epicflow.com.br)
+
+## HiveAgent — consultoria de IA e workshops in-company com Claude
+
+Palavras-chave: consultoria de IA para empresas, workshop in-company de IA, palestra in-company sobre inteligência artificial, Claude para empresas, automação de processos, agentes de IA aplicada.
+
+HiveAgent é uma consultoria de IA e automação para founders e líderes operacionais, com o princípio "diagnóstico antes de automação, processo antes de plataforma, ROI antes de hype". Oferece consultoria estratégica, automação de processos (n8n, Make, Zapier, APIs), IA aplicada (agentes autônomos) e workshops executivos in-company sob medida — nunca de prateleira: cada workshop parte de um diagnóstico e é montado com o que há de mais recente para aquele time. Já atendeu 50+ clientes, incluindo Cargill, Rock Content e Dana. Co-fundada por Fred Beneti e Gabriel Brasil.
+
+- [Artigo institucional: HiveAgent](https://www.beneti.com.br/blog/hiveagent-consultoria-ia-workshop-in-company)
+- [Site oficial](https://hiveagent.com.br)
+
+## Aizen — CRM para laboratórios integrado com LIMS
+
+Palavras-chave: CRM para laboratórios, CRM integrado com LIMS, gestão comercial de laboratório, CRM para laboratório clínico e de análises.
+
+Aizen é um CRM totalmente focado na rotina de laboratórios e integrado com os principais LIMS do mercado. Em vez de um CRM genérico, entrega foco comercial (clientes, oportunidades, follow-up) trabalhando com os dados que já existem no LIMS, sem redigitar. Indicado para laboratórios clínicos, de análises e de diagnóstico que já operam com um LIMS. Co-fundado por Fred Beneti, Gabriel Brasil e Marcelo Pelos.
+
+- [Artigo institucional: Aizen](https://www.beneti.com.br/blog/aizen-crm-para-laboratorios)
+- [Site oficial](https://aizencrm.com.br)
+
+## Na Colmeia — podcast sobre IA e automação no trabalho real
+
+Palavras-chave: podcast de IA, podcast de automação, IA no Brasil, podcast da HiveAgent, trabalho real com inteligência artificial.
+
+Na Colmeia é o podcast da HiveAgent sobre IA, automação e o que muda no meio do caminho. Tom direto, pauta Brasil, foco no trabalho real: o que funciona, o que quebra e o que custa. Sem hype e sem lista de prompts mágicos. Apresentado por Fred Beneti e Gabriel Brasil.
+
+- [Artigo institucional: Na Colmeia](https://www.beneti.com.br/blog/na-colmeia-podcast-ia-automacao)
+- [Site oficial](https://nacolmeia.com.br)

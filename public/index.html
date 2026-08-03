@@ -855,6 +855,84 @@
       transform: translate(0, 0);
     }
 
+    /* ─── WRITING / BLOG ─── */
+    #writing {
+      padding: 6rem 3.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .writing-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .writing-row {
+      background: var(--bg);
+      padding: 1.6rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      text-decoration: none;
+      color: var(--txt);
+      transition: background 0.25s;
+    }
+
+    .writing-row:hover {
+      background: var(--card);
+    }
+
+    .writing-row .wr-tag {
+      font-family: var(--mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--y);
+      flex-shrink: 0;
+      width: 150px;
+    }
+
+    .writing-row .wr-title {
+      font-family: var(--ox);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--txt);
+      flex: 1;
+      line-height: 1.25;
+    }
+
+    .writing-row .wr-arrow {
+      font-family: var(--mono);
+      color: var(--y);
+      opacity: 0.4;
+      transition: all 0.25s;
+      flex-shrink: 0;
+    }
+
+    .writing-row:hover .wr-arrow {
+      opacity: 1;
+      transform: translate(3px, -3px);
+    }
+
+    @media (max-width: 768px) {
+      .writing-row {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .writing-row .wr-tag {
+        width: auto;
+      }
+
+      .writing-row .wr-arrow {
+        display: none;
+      }
+    }
+
     /* ─── FOOTER ─── */
     footer {
       padding: 2.5rem 3.5rem;
@@ -1002,6 +1080,7 @@
       <a href="#services" class="nav-hide">Serviços</a>
       <a href="#experience" class="nav-hide">Trajetória</a>
       <a href="#products" class="nav-hide">Produtos</a>
+      <a href="/blog/" class="nav-hide">Blog</a>
       <a href="https://www.linkedin.com/in/beneti/" target="_blank" rel="noopener" class="nav-cta">LinkedIn ↗</a>
     </nav>
   </header>
@@ -1077,7 +1156,7 @@
           <div class="svc-num">01</div>
           <div class="svc-icon">◈</div>
           <div class="svc-name">Workshops<br>de IA</div>
-          <div class="svc-desc">Para founders e líderes que precisam tomar decisões com IA — não só ouvir sobre ela.
+          <div class="svc-desc">Para founders e líderes que precisam tomar decisões com IA, não só ouvir sobre ela.
           </div>
         </div>
         <div class="svc-item reveal">
@@ -1260,12 +1339,47 @@
     </div>
   </section>
 
+  <!-- ── WRITING / BLOG ── -->
+  <section id="writing">
+    <div class="wrap">
+      <div class="eyebrow reveal">// escritos</div>
+      <h2 class="section-h reveal">BLOG</h2>
+      <div class="writing-list reveal">
+        <a href="/blog/epicflow-atendimento-whatsapp-api-oficial" class="writing-row">
+          <span class="wr-tag">EpicFlow</span>
+          <span class="wr-title">Atendimento e automação no WhatsApp com API oficial</span>
+          <span class="wr-arrow">↗</span>
+        </a>
+        <a href="/blog/hiveagent-consultoria-ia-workshop-in-company" class="writing-row">
+          <span class="wr-tag">HiveAgent</span>
+          <span class="wr-title">Consultoria de IA e workshops in-company com Claude</span>
+          <span class="wr-arrow">↗</span>
+        </a>
+        <a href="/blog/aizen-crm-para-laboratorios" class="writing-row">
+          <span class="wr-tag">Aizen</span>
+          <span class="wr-title">O CRM feito para a rotina de laboratórios</span>
+          <span class="wr-arrow">↗</span>
+        </a>
+        <a href="/blog/na-colmeia-podcast-ia-automacao" class="writing-row">
+          <span class="wr-tag">Na Colmeia</span>
+          <span class="wr-title">O podcast sobre IA e automação no trabalho real</span>
+          <span class="wr-arrow">↗</span>
+        </a>
+      </div>
+      <div class="svc-cta reveal">
+        <span class="svc-cta-label">// todos os conteúdos</span>
+        <a href="/blog/" class="btn btn-solid">→ Ver o blog</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ── FOOTER ── -->
   <footer>
     <div class="footer-id">
       <strong>FRED BENETI</strong> &mdash; fred@hiveagent.com.br
     </div>
     <div class="footer-links">
+      <a href="/blog/">Blog</a>
       <a href="https://www.linkedin.com/in/beneti/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://hiveagent.com.br" target="_blank" rel="noopener">HiveAgent</a>
       <a href="https://epicflow.com.br" target="_blank" rel="noopener">EpicFlow</a>
